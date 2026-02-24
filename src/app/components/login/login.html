@@ -1,0 +1,54 @@
+<div class="container-fluid login-container">
+    <div class="row justify-content-center align-items-center h-100">
+        <div class="col-12 col-sm-10 col-md-8 col-lg-6 col-xl-4">
+            <div class="card shadow-lg p-4 p-md-5 rounded-3 border-0">
+                <div class="card-body">
+                    <h2 class="card-title text-center mb-4 fw-bold text-primary">
+                        <i class="bi bi-lock-fill me-2"></i> Iniciar Sesion 
+                    </h2>
+
+                    <!-- Formulario de Login -->
+                     <form (ngSubmit)="onSubmit()">
+
+                        <!-- Campo Usuario -->
+                         <div class="mb-3">
+                            <label for="usuario" class="form-label">Usuario</label>
+                            <input
+                                type="text"
+                                id="usuario"
+                                name="usuario"
+                                [(ngModel)]="credentials.user"
+                                class="form-control"
+                                placeholder="Ej. cujsanchezg"
+                                >
+                         </div>
+                         <!-- Campo Contrasena -->
+                          <div class="mb-4">
+                            <label for="password" class="form-label">Contrasena</label>
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                [(ngModel)]="credentials.password"
+                                required
+                                class="form-control"
+                                placeholder="••••••••"
+                                >
+                          </div>
+
+                          <!-- Boton de Envio -->
+                           <div class="d-grid gap-2">
+                            <button
+                                type="submit"
+                                class="btn btn-primary btn-lg fw-bold"
+                                >
+                                Entrar
+                            </button>
+                           </div>
+
+                     </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,23 @@
+.login-container {
+/* Hace que el contenedor ocupe la altura completa de la ventada del navegador (viweport height)*/
+height: 100vh;
+
+/* Establece un fondo claro para la pagina de login */
+background-color: #f4f6f9;
+
+/* Asegura que los margenes no afecten la altura */
+margin: 0;
+}
+
+/* El h-100 en el HTML depende de que su padre tenga altura definida. */
+/* Como .login-container tiene 100vh esto funcionara */
+
+.card {
+    /* Estilos para asegurar que la tarjeta no sea demasiado pequena en pantallas grandes */
+    min-width: 350px;
+}
+
+/* Estilo para el icono y el titulo si deseas un color primario mas suave */
+.card-title .bi {
+    color: #007bff; /*Color primario Bootstrap*/
+}
